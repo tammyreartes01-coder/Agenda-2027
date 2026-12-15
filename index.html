@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><title>Agenda 2027</title>
+<meta name="claude:search" content="Agenda digital 2027 en español, minimalista y femenina, en tonos marfil, verde olivo y rosa. Incluye calendario anual, organizador mensual, planificador semanal, páginas diarias, metas, hábitos, finanzas, salud, proyectos, listas, notas y revisión trimestral. Todo editable y navegable por pestañas; parecida a un planner o bullet journal.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;1,500&family=Lato:wght@300;400;700&display=swap">
+<style>
+:root{--bg:#FAF6EC;--ol:#7D8461;--rp:#F4D6D6;--rv:#C08497;--tx:#4b4e3d;--card:#fffdf8;--ln:#e7ddcb;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#24231e;--ol:#a8b088;--rp:#4a393c;--rv:#d49aab;--tx:#ece6d6;--card:#2e2d26;--ln:#4a483c}}
+:root[data-theme=dark]{--bg:#24231e;--ol:#a8b088;--rp:#4a393c;--rv:#d49aab;--tx:#ece6d6;--card:#2e2d26;--ln:#4a483c}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font:400 15px/1.5 Lato,Montserrat,system-ui,sans-serif}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--ln);display:flex;gap:4px;overflow-x:auto;padding:8px 10px;scrollbar-width:none}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:12}
+nav a{flex:none;color:var(--ol);text-decoration:none;padding:6px 12px;border-radius:20px;font-size:13px;letter-spacing:.02em}
+nav a.on{background:var(--rp);color:var(--tx);font-weight:700}
+main{max-width:780px;margin:0 auto;padding:18px 14px 60px}
+h1,h2,h3,.cv{font-family:"Cormorant Garamond","Playfair Display",Georgia,serif;color:var(--ol);font-weight:600;margin:0}
+h1{font-size:clamp(30px,7vw,44px);text-align:center}
+h3{font-size:20px;margin-bottom:8px;padding-bottom:6px;border-bottom:1px solid var(--rp)}
+h3 a{color:inherit;text-decoration:none}
+a{color:var(--rv)}
+header{text-align:center;margin-bottom:14px}
+.bot{display:block;margin:6px auto 14px;width:200px;max-width:60%}
+.card{background:var(--card);border:1px solid var(--ln);border-radius:18px;padding:16px;margin-bottom:14px}
+.grid{display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.grid>.card{margin:0}
+label{display:block;font-size:12px;color:var(--rv);margin:10px 0 0}
+input:not([type=checkbox]),textarea,select{width:100%;box-sizing:border-box;border:0;border-bottom:1px solid var(--ln);background:transparent;color:inherit;font:inherit;padding:7px 2px;border-radius:0}
+input:focus,textarea:focus,select:focus{outline:0;border-bottom-color:var(--rv);background:var(--rp)}
+textarea{resize:vertical;border:1px solid var(--ln);border-radius:12px;padding:8px 10px}
+textarea.lined{border-radius:0;border:0;line-height:30px;background:repeating-linear-gradient(transparent 0 29px,var(--ln) 29px 30px)}
+textarea.dots{border:0;line-height:24px;background:radial-gradient(var(--ln) 1.2px,transparent 1.6px) 0 0/24px 24px}
+input[type=checkbox]{accent-color:var(--rv);width:18px;height:18px;flex:none;margin:0}
+.r{display:flex;gap:8px;align-items:center;margin-bottom:2px}.r input:not([type=checkbox]){flex:1}
+.c3{display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:6px}.c2{display:grid;grid-template-columns:1fr 1fr;gap:8px}.c4{display:grid;grid-template-columns:1.5fr 1fr 1fr 1fr;gap:6px}
+.pn{display:flex;align-items:center;justify-content:space-between;gap:8px}.pn a{font-size:30px;text-decoration:none;padding:0 14px;color:var(--rv)}
+.c{text-align:center}.pill{display:inline-block;background:var(--rp);color:var(--tx);text-decoration:none;border-radius:14px;padding:2px 12px;margin:3px;font-size:13px}
+.cal{display:grid;grid-template-columns:repeat(7,1fr);gap:2px;text-align:center;font-size:12px}
+.cal .w{color:var(--rv);font-weight:700}.cal a{color:inherit;text-decoration:none;padding:4px 0;border-radius:9px}
+.cal>:nth-child(7n){color:var(--rv)}.cal a.h{background:var(--rv);color:#fff}.cal a:hover{background:var(--rp)}
+.big{font-size:15px;gap:5px}.big a{min-height:42px;border:1px solid var(--ln);padding:6px 0;border-radius:12px}
+.lg span{display:inline-block;width:16px;height:16px;background:var(--rv);border-radius:5px;vertical-align:middle}
+.cover{text-align:center;padding:36px 0}.cv{font-size:clamp(54px,16vw,96px);line-height:1}.cv em{color:var(--rv);font-weight:500}
+.btn{display:inline-block;background:var(--rv);color:#fff;text-decoration:none;padding:10px 26px;border-radius:24px;margin-top:20px}
+.hab{display:grid;grid-template-columns:1fr repeat(7,24px);gap:4px;align-items:center;font-size:11px;text-align:center}
+.sc{overflow-x:auto}table{border-collapse:collapse;font-size:11px;text-align:center}td,th{padding:3px;border-bottom:1px solid var(--ln)}td:first-child{position:sticky;left:0;background:var(--card);min-width:110px}
+.hr{width:46px;font-size:12px;color:var(--ol);flex:none}
+.m input{display:none}.m span{font-size:22px;opacity:.35;filter:grayscale(1);cursor:pointer;padding:2px 4px;border-radius:10px}.m input:checked+span{opacity:1;filter:none;background:var(--rp)}
+.box textarea{min-height:110px}
+</style></head><body>
+<nav id="nav"></nav><main id="main"></main>
+<script>
+const M=['Enero','Febrero','Marzo','Abril','Mayo','Junio','Julio','Agosto','Septiembre','Octubre','Noviembre','Diciembre'],D=['L','M','X','J','V','S','D'],DN=['Lunes','Martes','Miércoles','Jueves','Viernes','Sábado','Domingo'];
+const H={'1-1':'Año Nuevo','1-6':'Reyes Magos','3-25':'Jueves Santo','3-26':'Viernes Santo','3-28':'Domingo de Pascua','5-1':'Día del Trabajo','8-15':'Asunción','10-12':'Día de la Hispanidad','11-1':'Todos los Santos','12-8':'Inmaculada Concepción','12-25':'Navidad'};
+let S={};try{S=JSON.parse(localStorage.getItem('ag27')||'{}')}catch(e){}
+const save=()=>{try{localStorage.setItem('ag27',JSON.stringify(S))}catch(e){}};
+let P='',n=0;const K=()=>`data-k="${P}.${n++}"`;
+const f=(p='',t='text')=>`<input type="${t}" placeholder="${p}" ${K()}>`;
+const ta=(r=3,p='',c='')=>`<textarea rows="${r}" placeholder="${p}" class="${c}" ${K()}></textarea>`;
+const ck=()=>`<input type="checkbox" ${K()}>`;
+const sel=o=>`<select ${K()}>${o.map(x=>`<option>${x}</option>`).join('')}</select>`;
+const rows=(k,fn)=>Array.from({length:k},(_,i)=>fn(i)).join('');
+const cr=(p,k=1)=>rows(k,()=>`<div class="r">${ck()}${f(p)}</div>`);
+const card=(t,b)=>`<section class="card"><h3>${t}</h3>${b}</section>`;
+const g=h=>`<div class="grid">${h}</div>`;
+const lab=(l,h)=>`<label>${l}</label>${h}`;
+const bot=()=>{let p='M5 34',l='';for(let x=5;x<=185;x+=10){const y=34-14*Math.sin(Math.PI*(x-5)/190);p+=`L${x} ${y.toFixed(1)}`;if(x>15&&x<180){const s=(x/10|0)%2?-1:1;l+=`<ellipse cx="${x}" cy="${(y+s*5).toFixed(1)}" rx="8" ry="3" transform="rotate(${-s*35} ${x} ${(y+s*5).toFixed(1)})" fill="var(--ol)" opacity=".45"/>`}}
+const fl=[0,72,144,216,288].map(a=>`<ellipse cx="205" cy="14" rx="3.2" ry="6.5" transform="rotate(${a} 205 20)" fill="var(--rv)" opacity=".55"/>`).join('');
+return `<svg class="bot" viewBox="0 0 220 50" fill="none" aria-hidden="true"><path d="${p}" stroke="var(--ol)" stroke-width="1" stroke-linejoin="round"/>${l}${fl}<circle cx="205" cy="20" r="2" fill="var(--ol)"/></svg>`};
+const hd=t=>`<header><h1>${t}</h1>${bot()}</header>`;
+const pn=(b,i,mx,t)=>`<div class="pn"><a href="#${b}-${Math.max(1,i-1)}" aria-label="Anterior">‹</a><h1>${t}</h1><a href="#${b}-${Math.min(mx,i+1)}" aria-label="Siguiente">›</a></div>${bot()}`;
+const W0=new Date(2026,11,28),wk=d=>Math.floor(Math.round((d-W0)/864e5)/7)+1;
+const fmt=d=>`${d.getDate()} ${M[d.getMonth()].slice(0,3).toLowerCase()}`;
+const dl=(d,t)=>d.getFullYear()==2027?`<a href="#dia-${d.getMonth()+1}-${d.getDate()}">${t}</a>`:t;
+const mcal=(m,big)=>{const off=(new Date(2027,m,1).getDay()+6)%7,len=new Date(2027,m+1,0).getDate();let h=`<div class="cal${big?' big':''}">`+D.map(d=>`<span class="w">${d}</span>`).join('')+'<i></i>'.repeat(off);
+for(let d=1;d<=len;d++){const o=H[(m+1)+'-'+d];h+=`<a href="#dia-${m+1}-${d}"${o?` class="h" title="${o}"`:''}>${d}</a>`}return h+'</div>'};
+const cats=['Personal','Salud','Finanzas','Trabajo','Relaciones','Crecimiento'];
+const V={
+portada:()=>`<div class="cover"><div class="cv">Agenda<br><em>2027</em></div>${bot()}<div style="max-width:380px;margin:auto;text-align:left">${lab('Nombre',f('Tu nombre'))}${lab('Frase del año',ta(2,'Mi frase para este año…'))}</div><a class="btn" href="#datos">Comenzar</a></div>`,
+datos:()=>hd('Datos personales')+card('Sobre mí',['Nombre completo','Fecha de nacimiento','Dirección','Teléfono','Correo electrónico','Tipo de sangre','Alergias','Contacto de emergencia'].map(l=>lab(l,f())).join(''))+card('Contactos importantes',rows(12,()=>`<div class="c3">${f('Nombre')}${f('Teléfono')}${f('Relación')}</div>`)),
+calendario:()=>hd('Calendario 2027')+g(M.map((m,i)=>card(`<a href="#mes-${i+1}">${m}</a>`,mcal(i))).join(''))+card('Festivos',`<p class="lg"><span></span> Festivo generales; toca un día para abrir su página.</p>`+Object.entries(H).map(([k,v])=>{const[a,b]=k.split('-');return `<div>${b} ${M[a-1].toLowerCase()} · ${v}</div>`}).join('')+lab('Mis festivos locales',ta(3))),
+vision:()=>hd('Visión del año')+card('Mi palabra del año',f('Una palabra que guíe 2027'))+g(card('Intenciones',cr('Intención',5))+card('Sueños',cr('Sueño',5)))+card('Tablero de inspiración',`<div class="grid box">${rows(6,()=>ta(4,'Imagen, frase, color, lugar…'))}</div>`),
+metas:()=>hd('Metas y objetivos')+g(cats.map(c=>card(c,lab('Meta',f())+lab('Pasos de acción',cr('Paso',3))+lab('Fecha límite',f('','date')))).join('')),
+mes:a=>{const m=+a-1,w1=wk(new Date(2027,m,1)),w2=wk(new Date(2027,m+1,0));
+return pn('mes',+a,12,M[m]+' 2027')+card('Calendario',mcal(m,1))+`<p class="c">Semanas: ${Array.from({length:w2-w1+1},(_,i)=>`<a class="pill" href="#semana-${w1+i}">Semana ${w1+i}</a>`).join('')} <a class="pill" href="#habitos-${a}">Hábitos</a> <a class="pill" href="#finanzas-${a}">Finanzas</a></p>`+g(card('Fechas importantes',ta(5))+card('Prioridades del mes',cr('Prioridad',3))+card('Metas mensuales',cr('Meta',3))+card('Cumpleaños',ta(4)))+card('Balance del mes',g(lab('Lo que salió bien',ta(3))+lab('Lo que puedo mejorar',ta(3))+lab('Aprendizaje',ta(3))))},
+semana:a=>{const N=+a,s=new Date(2026,11,28+(N-1)*7),dd=i=>new Date(2026,11,28+(N-1)*7+i),mid=dd(3),mm=mid.getFullYear()<2027?1:mid.getFullYear()>2027?12:mid.getMonth()+1;
+return pn('semana',N,53,`Semana ${N}`)+`<p class="c">${fmt(s)} – ${fmt(dd(6))} · <a href="#mes-${mm}">Ver mes</a> · <a href="#salud-${N}">Salud</a></p>`+g(card('Prioridades',cr('Prioridad',3))+card('Hábitos',`<div class="hab"><span></span>${D.map(d=>`<span>${d}</span>`).join('')}</div>`+rows(3,()=>`<div class="hab">${f('Hábito')}${rows(7,()=>ck())}</div>`)))+`<div class="grid" style="margin-top:14px">`+rows(7,i=>{const d=dd(i),o=H[(d.getMonth()+1)+'-'+d.getDate()];return card(dl(d,`${DN[i]} ${d.getDate()}`),(o?`<small>${o}</small>`:'')+lab('Citas',ta(2))+lab('Tareas',cr('Tarea',3)))})+`</div>`},
+dia:a=>{const[m,d]=a.split('-').map(Number),t=new Date(2027,m-1,d),i=(t.getDay()+6)%7,o=H[m+'-'+d],pv=new Date(2027,m-1,d-1),nx=new Date(2027,m-1,d+1),ar=(x,s)=>x.getFullYear()==2027?`<a href="#dia-${x.getMonth()+1}-${x.getDate()}">${s}</a>`:'<span></span>';
+return `<div class="pn">${ar(pv,'‹')}<h1>${DN[i]} ${d} de ${M[m-1].toLowerCase()}</h1>${ar(nx,'›')}</div>${bot()}<p class="c">${o?o+' · ':''}<a href="#semana-${wk(t)}">Semana ${wk(t)}</a> · <a href="#mes-${m}">${M[m-1]}</a></p>`+g(card('Agenda',rows(16,k=>`<div class="r"><span class="hr">${String(k+6).padStart(2,'0')}:00</span>${f()}</div>`))+`<div>`+card('Tareas del día',cr('Tarea',6))+card('Gratitud',rows(3,()=>f('Hoy agradezco…')))+card('Ánimo',['😞','😐','🙂','😊','🥰'].map(e=>`<label class="m" style="display:inline-block;margin:0">${ck()}<span>${e}</span></label>`).join(''))+card('Agua',rows(8,()=>`<label class="m" style="display:inline-block;margin:0">${ck()}<span>💧</span></label>`))+`</div>`)},
+tareas:()=>hd('Lista de tareas')+card('Pendientes',rows(18,()=>`<div class="r" style="flex-wrap:wrap;margin-bottom:8px">${ck()}${f('Tarea')}<span style="display:flex;gap:6px;width:100%;padding-left:26px">${sel(['Alta','Media','Baja'])}${f('','date')}</span></div>`)),
+habitos:a=>{const m=+a-1,len=new Date(2027,m+1,0).getDate();return pn('habitos',+a,12,'Hábitos · '+M[m])+`<div class="card sc"><table><tr><td></td>${Array.from({length:len},(_,i)=>`<th>${i+1}</th>`).join('')}</tr>${rows(10,()=>`<tr><td>${f('Hábito')}</td>${rows(len,()=>`<td>${ck()}</td>`)}</tr>`)}</table></div>`},
+finanzas:a=>{const m=+a-1;return pn('finanzas',+a,12,'Finanzas · '+M[m])+g(card('Ingresos',rows(3,()=>`<div class="c2">${f('Concepto')}${f('$','number')}</div>`))+card('Presupuesto',`<div class="c3"><span></span><small>Previsto</small><small>Real</small></div>`+['Vivienda','Alimentación','Transporte','Salud','Ocio','Otros'].map(c=>`<div class="c3"><span>${c}</span>${f('','number')}${f('','number')}</div>`).join('')))+card('Control de gastos',rows(8,()=>`<div class="c3">${f('','date')}${f('Concepto')}${f('$','number')}</div>`))+g(card('Ahorro',lab('Meta de ahorro',f('','number'))+lab('Ahorrado',f('','number'))+lab('Para qué',f()))+card('Deudas',rows(4,()=>`<div class="c3">${f('Acreedor')}${f('Saldo','number')}${f('Pago','number')}</div>`)))},
+salud:a=>{const N=+a,dd=i=>new Date(2026,11,28+(N-1)*7+i);return pn('salud',N,53,`Salud · Semana ${N}`)+`<p class="c">${fmt(dd(0))} – ${fmt(dd(6))}</p>`+card('Ejercicio',rows(7,i=>`<div class="c3"><span>${DN[i]}</span>${f('Actividad')}${f('min','number')}</div>`))+card('Comidas',rows(7,i=>`<b>${DN[i]}</b><div class="c3">${f('Desayuno')}${f('Almuerzo')}${f('Cena')}</div>`))+card('Sueño',rows(7,i=>`<div class="c4"><span>${DN[i].slice(0,3)}</span>${f('Dormir','time')}${f('Despertar','time')}${f('Horas','number')}</div>`))+card('Autocuidado',cr('Mi ritual de autocuidado',8))},
+ideas:()=>hd('Ideas')+card('Tema',f('¿Sobre qué quiero pensar?'))+card('Lluvia de ideas',ta(9,'Escribe sin filtro…','lined'))+g(card('Para desarrollar',cr('Idea',8))+card('Para probar',cr('Idea',8))),
+proyectos:()=>hd('Proyectos')+g(rows(3,()=>card('Proyecto',f('Nombre')+lab('Objetivo',f())+lab('Fecha final',f('','date'))+lab('Paso a paso',rows(6,()=>`<div class="r">${ck()}${f('Paso')}</div>`))+lab('Notas',ta(2)))).replace(/<\/section><section/g,'</section><section')),
+listas:()=>hd('Listas')+g(['Lectura','Películas y series','Por viajar'].map(t=>card(t,cr('',10))).join('')),
+fechas:()=>hd('Cumpleaños y fechas')+g(M.map((m,i)=>card(`<a href="#mes-${i+1}">${m}</a>`,ta(3,'Día · Nombre'))).join(''))+card('Fechas especiales',ta(5,'Aniversarios, eventos…')),
+notas:()=>hd('Notas')+card('Rayada',ta(10,'','lined'))+card('Punteada',ta(10,'','dots'))+card('En blanco',ta(10)),
+claves:()=>hd('Contraseñas y compras')+card('Aviso de privacidad','<p>Lo que escribes se guarda solo en este dispositivo y navegador, sin cifrar. Para tus claves más sensibles usa un gestor de contraseñas; aquí anota pistas, no contraseñas completas.</p>')+card('Contraseñas',rows(8,()=>`<div class="c3">${f('Sitio')}${f('Usuario')}${f('Pista','password')}</div>`)+`<p><a href="#" onclick="document.querySelectorAll('input[type=password],input[data-pw]').forEach(e=>{e.type=e.type=='password'?'text':'password';e.dataset.pw=1});return false">Mostrar u ocultar pistas</a></p>`)+card('Lista de compras',cr('Producto',14)),
+revision:()=>hd('Revisión y balance')+g(['Primer','Segundo','Tercer','Cuarto'].map((t,i)=>card(t+' trimestre',lab('Logros',ta(3))+lab('Retos',ta(3))+lab('Aprendizajes',ta(3))+lab('Ajustes para el siguiente',ta(3)))).join(''))+card('Balance anual',g(lab('Mis mayores logros',ta(5))+lab('Aprendizajes del año',ta(5))+lab('Gratitud',ta(5))+lab('Palabra para 2028',ta(2))))};
+const T=[['portada','Portada'],['datos','Datos'],['calendario','Calendario'],['vision','Visión'],['metas','Metas'],['mes-1','Meses'],['semana-1','Semanas'],['dia-1-1','Días'],['tareas','Tareas'],['habitos-1','Hábitos'],['finanzas-1','Finanzas'],['salud-1','Salud'],['ideas','Ideas'],['proyectos','Proyectos'],['listas','Listas'],['fechas','Fechas'],['notas','Notas'],['claves','Claves'],['revision','Revisión']];
+document.getElementById('nav').innerHTML=T.map(([h,l])=>`<a href="#${h}" data-b="${h.split('-')[0]}">${l}</a>`).join('');
+function go(){const h=location.hash.slice(1)||'portada',[b,...r]=h.split('-');const v=V[b]||V.portada;P=h;n=0;
+document.getElementById('main').innerHTML=v(r.join('-'));
+document.querySelectorAll('#main [data-k]').forEach(e=>{const x=S[e.dataset.k];if(x!==undefined){e.type=='checkbox'?e.checked=x:e.value=x}});
+document.querySelectorAll('nav a').forEach(a=>{const on=a.dataset.b==b;a.classList.toggle('on',on);if(on)a.scrollIntoView({inline:'center',block:'nearest'})});scrollTo(0,0)}
+document.addEventListener('input',e=>{const k=e.target.dataset&&e.target.dataset.k;if(k){S[k]=e.target.type=='checkbox'?e.target.checked:e.target.value;save()}});
+addEventListener('hashchange',go);go();
+</script></body></html>
